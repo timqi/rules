@@ -3190,7 +3190,6 @@ ip-cidr,117.132.0.0/15,direct
 ip-cidr,117.134.0.0/17,direct
 ip-cidr,117.134.128.0/18,direct
 ip-cidr,117.134.212.0/23,direct
-ip-cidr,117.134.218.0/23,direct
 ip-cidr,117.134.222.0/23,direct
 ip-cidr,117.134.232.0/22,direct
 ip-cidr,117.134.236.0/23,direct
