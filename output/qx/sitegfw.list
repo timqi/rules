@@ -147,6 +147,7 @@ host-suffix,andygod.com,proxy
 host-suffix,angola.org,proxy
 host-suffix,angularjs.org,proxy
 host-suffix,aniscartujo.com,proxy
+host-suffix,anntw.com,proxy
 host-suffix,anobii.com,proxy
 host-suffix,anonfiles.com,proxy
 host-suffix,anonymouse.org,proxy
@@ -205,6 +206,7 @@ host-suffix,asianfanfics.com,proxy
 host-suffix,asiansexdiary.com,proxy
 host-suffix,asiaone.com,proxy
 host-suffix,asiasociety.org,proxy
+host-suffix,asiatimes.com,proxy
 host-suffix,ask.com,proxy
 host-suffix,askstudent.com,proxy
 host-suffix,askynz.net,proxy
@@ -486,6 +488,7 @@ host-suffix,chenpokong.com,proxy
 host-suffix,chenpokongvip.com,proxy
 host-suffix,cherrysave.com,proxy
 host-suffix,chhongbi.org,proxy
+host-suffix,chiangraitimes.com,proxy
 host-suffix,china-mmm.net,proxy
 host-suffix,china-week.com,proxy
 host-suffix,china101.com,proxy
@@ -1192,6 +1195,7 @@ host-suffix,gu-chu-sum.org,proxy
 host-suffix,guaguass.com,proxy
 host-suffix,guishan.org,proxy
 host-suffix,gumroad.com,proxy
+host-suffix,gunosy.com,proxy
 host-suffix,gunsamerica.com,proxy
 host-suffix,gutteruncensored.com,proxy
 host-suffix,gvlib.com,proxy
@@ -1341,6 +1345,7 @@ host-suffix,hxwk.org,proxy
 host-suffix,hybrid-analysis.com,proxy
 host-suffix,hyperbeam.com,proxy
 host-suffix,hyperrate.com,proxy
+host-suffix,i-meihua.com,proxy
 host-suffix,i-scmp.com,proxy
 host-suffix,i818hk.com,proxy
 host-suffix,iavian.net,proxy
@@ -1447,6 +1452,7 @@ host-suffix,ivpn.net,proxy
 host-suffix,ixquick.com,proxy
 host-suffix,iyouport.com,proxy
 host-suffix,iyouport.org,proxy
+host-suffix,j-cast.com,proxy
 host-suffix,jackjia.com,proxy
 host-suffix,jamestown.org,proxy
 host-suffix,jamyangnorbu.com,proxy
@@ -1611,6 +1617,7 @@ host-suffix,liuxiaotong.com,proxy
 host-suffix,live,proxy
 host-suffix,live.com,proxy
 host-suffix,livecoin.net,proxy
+host-suffix,livedoor.com,proxy
 host-suffix,liveleak.com,proxy
 host-suffix,livemint.com,proxy
 host-suffix,livestream.com,proxy
@@ -1868,6 +1875,7 @@ host-suffix,news18.com,proxy
 host-suffix,newsancai.com,proxy
 host-suffix,newsblur.com,proxy
 host-suffix,newsmax.com,proxy
+host-suffix,newspicks.com,proxy
 host-suffix,newstamago.com,proxy
 host-suffix,newstapa.org,proxy
 host-suffix,newstatesman.com,proxy
@@ -1889,6 +1897,7 @@ host-suffix,nhentai.com,proxy
 host-suffix,nhentai.net,proxy
 host-suffix,ni,proxy
 host-suffix,nico,proxy
+host-suffix,nifty.com,proxy
 host-suffix,nightlife141.com,proxy
 host-suffix,nike.com,proxy
 host-suffix,nikke-en.com,proxy
@@ -2411,11 +2420,13 @@ host-suffix,slheng.com,proxy
 host-suffix,slickvpn.com,proxy
 host-suffix,slides.com,proxy
 host-suffix,slideshare.net,proxy
+host-suffix,slownews.com,proxy
 host-suffix,slutmoonbeam.com,proxy
 host-suffix,sm,proxy
 host-suffix,sm-miracle.com,proxy
 host-suffix,smartdnsproxy.com,proxy
 host-suffix,smartmailcloud.com,proxy
+host-suffix,smartnews.com,proxy
 host-suffix,sn,proxy
 host-suffix,snapseed.com,proxy
 host-suffix,sndcdn.com,proxy
@@ -2597,6 +2608,9 @@ host-suffix,tg,proxy
 host-suffix,tg-me.com,proxy
 host-suffix,tgstat.com,proxy
 host-suffix,th,proxy
+host-suffix,thaiexaminer.com,proxy
+host-suffix,thaipbsworld.com,proxy
+host-suffix,thaipublica.org,proxy
 host-suffix,the-sun.com,proxy
 host-suffix,theatlantic.com,proxy
 host-suffix,theatrum-belli.com,proxy
