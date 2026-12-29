@@ -310,10 +310,13 @@ host-suffix,xn--ngstr-lra8j.com,proxy
 host-suffix,youtube-3rd-party.com,proxy
 host-suffix,youtube-nocookie.com,proxy
 host-suffix,youtube.com,proxy
+host-suffix,youtubebrandcast.com,proxy
 host-suffix,youtubeeducation.com,proxy
 host-suffix,youtubefanfest.com,proxy
 host-suffix,youtubegaming.com,proxy
 host-suffix,youtubego.com,proxy
 host-suffix,youtubekids.com,proxy
 host-suffix,youtubemobilesupport.com,proxy
+host-suffix,youtubemusic.com,proxy
+host-suffix,youtubetv.com,proxy
 host-suffix,ytimg.com,proxy
